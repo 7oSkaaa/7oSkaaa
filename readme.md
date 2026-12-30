@@ -352,6 +352,7 @@ My journey is driven by a love for problem-solving and building efficient softwa
 
 <!-- ACTIVITY-START -->
 
+- ⚡ Pushed to [7oSkaaa/Sorting-Algorithms](https://github.com/7oSkaaa/Sorting-Algorithms) `(2026-12-29)`
 - ⚡ Pushed to [7oSkaaa/Algorithms-Summary](https://github.com/7oSkaaa/Algorithms-Summary) `(2026-12-29)`
 
 <!-- ACTIVITY-END -->
